@@ -18,4 +18,8 @@ We had a basic UI to show Nick and see if he liked what we had come up with. He 
 
 # Third SCRUM meeting
 
-We talked about our last meeting with Nick and how the project is coming along and how we wouldn't be able to work much because of all the assignments and midterms coming up in other classes
+We talked about our last meeting with Nick and how the project is coming along and how we wouldn't be able to work much because of all the assignments and midterms coming up in other classes. He understood and told us to email him when we make more progress or have any questions.
+
+# Architecture assignment meeting
+
+We met to complete our architecture assignment and discuss more about the overall architecture of our project. We finally agreed on a database design and what information we needed to save and why we needed it. We also have a vision for how the rest of the UI should work and are just waiting for time to implement it.
