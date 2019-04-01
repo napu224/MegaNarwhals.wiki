@@ -23,3 +23,15 @@ We talked about our last meeting with Nick and how the project is coming along a
 # Architecture assignment meeting
 
 We met to complete our architecture assignment and discuss more about the overall architecture of our project. We finally agreed on a database design and what information we needed to save and why we needed it. We also have a vision for how the rest of the UI should work and are just waiting for time to implement it.
+
+# After spring break SCRUM
+
+We all slacked pretty hard over spring break, but I think it was much needed. This week I plan on getting a leaderboard page in order and setting up another meeting with our customer Nick Ratliff. 
+
+# Next SCRUM meeting
+
+Due to being sick and busy with other classes I wasn't able to work on the leaderboard page, I will have plenty of time this weekend to get a backend working at least.
+
+# Coding the leaderboard page 1
+
+I spent a long time getting the backend of the leaderboard working. Right now I just have dummy information with a list of objects, which will be realtors, and they have a name, and number of potential, active, and past interactions. The leaderboard prints the name and order of the realtors who have the most interactions based on a button you click to be either potential, active, past, or all. There is no styling yet and I still need to figure out how I will be getting this information into the objects I need from the database.
