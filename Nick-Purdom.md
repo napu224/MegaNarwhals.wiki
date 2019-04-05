@@ -1,4 +1,6 @@
 # **First Meeting with Client**
+Our team drove over to the Ratliff Realty Company's office and met with Nick for the first time. We introduced ourselves and sat down to talk about his expectations for the application we'd be creating and what we feel could be accomplished by our team during the semester. He had already wrote down some notes and ideas on the whiteboard by the time we had arrived. He also showed us an app that he has used before that he thought might be good to model ours after. He described the realty business to us as a whole so we could better understand the motives for the application and understand the intricacies of what each piece of the whole puzzle would be accomplishing for his team. We left his office with a solid outline of what we would need to do at a bare minimum level and what an entirely finished product would be. We got together as a team for a short time after and discussed how we would divide the workload.
+
 
 
 # **Architecture Assignment Team Meeting**
