@@ -4,5 +4,9 @@ Our team drove over to the Ratliff Realty Company's office and met with Nick for
 # **First SCRUM Meeting**
 Our team discussed our meeting with Nick with Jeff. We described that we were going to evaluate different options with languages and that we had discussed how we'd divide the work.
 
+# **SCRUM Meeting #2**
+We informed Jeff of our choices for language use. We decided on React Native and Josh is still figuring out which database system he plans on using. He has a few choices and wants to pick the one that will work the best with React Native. Our initial plans for this week were to get a basic UI prepared to show Nick as we were set to have another meeting with him shortly after. Our plan is to take it step by step and keep Nick updated along the way to make it feel we are establishing a steady stream of progress with the application.
+
+
 # **Architecture Assignment Team Meeting**
 Our group met to complete the architecture assignment and discuss our presentation that we are scheduled for on Monday. We shared ideas on what is important to include in the presentation and who would present what. By finishing the different designs required for the assignment, we made progress in determining how we would like our database and UI to be implemented. We took a step forward with the meeting in our planning and it will help the future of our project. We are working towards completing parts of out project based on our estimated schedule that we'd like to keep up with. As it is midterm week, we discussed that most of us are fairly busy and might not have too much time to dedicate to coding this week.
