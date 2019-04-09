@@ -10,3 +10,12 @@ Began implementation of device call log. There needs to be permissions that are 
 
 4.08.2019
 Implemented the distinction between the platforms. 
+
+# Meeting with Nick
+4.08.2019
+Today our group met with our client, Nick. We showed him the progress that we had made on our app since our last meeting. Before we had a very simple wireframe so we were hoping he would be impressed with our progress. He liked where our app was going and the design of it currently. We then asked him if he would like to see any changes to it so far. He gave us these tips: 
+"Color code buttons to match status colors." This was perhaps his biggest critique. Our status changes color with each selection but we currently don't have a way that the user can see which selection will correlate with which color. We will be adding that color to the status buttons in an attempt to make it easier to use.
+"Default to current month for leader board". The leaderboard that we have will be able to select a range between two dates. Nick mentioned that the default for this leaderboard should be the current month (from the beginning of the month until the current date).
+Change "potential" to "prospecting". The word "potential" in our app should be changed to "prospecting".
+SOI- This is another acronym we need to change in our app.
+"Pretty up scoreboard" The scoreboard should be more fun so the users have a sense of pride when they are "winning". We mentioned having different colors and/or different trophy icons for those that are in the lead.
