@@ -15,3 +15,6 @@ Our third scrum meeting we informed Jeff that we all had a lot of work in other 
 
 # **Architecture Assignment Team Meeting**
 Our group met to complete the architecture assignment and discuss our presentation that we are scheduled for on Monday. We shared ideas on what is important to include in the presentation and who would present what. By finishing the different designs required for the assignment, we made progress in determining how we would like our database and UI to be implemented. We took a step forward with the meeting in our planning and it will help the future of our project. We are working towards completing parts of out project based on our estimated schedule that we'd like to keep up with. As it is midterm week, we discussed that most of us are fairly busy and might not have too much time to dedicate to coding this week.
+
+# **SCRUM meeting #4**
+We acknowledged the fact that we did not get much done over spring break and also that there are less assignments over the latter half of the semester and it should be used to code and get our project up and running. 
