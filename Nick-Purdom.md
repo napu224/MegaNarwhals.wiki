@@ -18,3 +18,12 @@ Our group met to complete the architecture assignment and discuss our presentati
 
 # **SCRUM meeting #4**
 We acknowledged the fact that we did not get much done over spring break and also that there are less assignments over the latter half of the semester and it should be used to code and get our project up and running. 
+
+# **Coding the Login system/features**
+I have begun diving into my specific portion of the project. I did some major research on authentication and connecting the front end of a login system to the back end. As of now until we get the back end set up, I have a basic login page and sign up page that simply takes in input text and then redirects to the rest of the app. I am currently working on the rest of the features that will be included once we get the database connected, including requirements for the text entries (password length, characters, etc), and ensuring that the app recognizes that a user is logged in. Upon a user signing up, the information they enter will be stored in the database so they are able to login as that user. Working on the functionality first, we will worry about the style and look of the app after we get everything working properly.
+
+# **SCRUM meeting #5**
+This meeting was more of the same. We are still doing some research to make sure we are building this project the best way possible and so we dont waste any time in the process. We want to make sure we are prepared before taking too many steps.
+
+# **SCRUM meeting #6**
+We talked about our progress with the app. I mentioned that I had made some progress on my portion of the coding. I was also going to focus on trying to get caught up on the developer notes. Being so behind, it is important to get caught up in order to hit the GCCR word count. Seeing the word count on canvas that I had so far, there is still a lot of work left to do.
