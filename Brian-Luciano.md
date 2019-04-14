@@ -32,6 +32,23 @@ We all slacked pretty hard over spring break, but I think it was much needed. Th
 
 Due to being sick and busy with other classes I wasn't able to work on the leaderboard page, I will have plenty of time this weekend to get a backend working at least.
 
-# Coding the leaderboard page 1
+# Coding the leaderboard
 
 I spent a long time getting the backend of the leaderboard working. Right now I just have dummy information with a list of objects, which will be realtors, and they have a name, and number of potential, active, and past interactions. The leaderboard prints the name and order of the realtors who have the most interactions based on a button you click to be either potential, active, past, or all. There is no styling yet and I still need to figure out how I will be getting this information into the objects I need from the database.
+
+# Refactoring the Pending and Log page
+
+I spent a couple days re factoring the code for the log and pending page. I changed to the styling and the object used to display each item. I also changed the the structure of the page being displayed so once the database is set up, everything that needs to be displayed will be displayed and isn't hard coded anymore. Also we figured out how to expand and collapse each button to make the user experience better and that code can be used on the contact page as well.
+
+# Contact page
+
+One of the largest challenges with this page is getting all of the contacts from the phone, this has been a problem because we don't know how to get permissions yet. Also, we don't know how the reporting will go for each contact yet.
+
+# Navigation bar
+
+We had a self implemented navigation tool created with react buttons, however I found a new, pre installed navigation tool that looks a lot better. After styling, we now have a pretty navigation bar that will help the user, only thing we need now is new icons that make sense for each page instead of the default options.
+
+# Meeting with Nick
+
+After a long time we met with Nick again and was able to show him all the progress we have made since showing him the basic wireframe. Some of the comments he had were to make the buttons color coded so it was easy to tell which category you were placing each interaction in, also he wanted the leaderboard page to be "prettier" which was already a plan and isn't completely styled yet anyways. We also got his input on how the reporting in the contact page should work and that can also be implemented once the database is finished.
+
