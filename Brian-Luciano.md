@@ -2,7 +2,7 @@ Brian Luciano
 
 # First meeting with Nick Ratliff:
 
-We talked with Nick and went over his "big vision" for the project and the priority of what functionalities he wanted more than others.
+We talked with Nick and went over his "big vision" for the project and the priority of what functionalities he wanted more than others. Overall this project seems very doable and I see this as a fun way to learn how to learn how to build apps.
 
 # First SCRUM meeting:
 
@@ -10,7 +10,7 @@ Talked about our first meeting with Nick and what he expects of us. We are looki
 
 # Second SCRUM meeting:
 
-We decided to use REACT Native to code our project. We are working on splitting up the work and getting a basic UI ready for our next meeting with Nick.
+We decided to use REACT Native to code our project. We are working on splitting up the work and getting a basic UI ready for our next meeting with Nick. Along with using REACT Native we are also looking into a database that will be able to work with both Android and iOS phones.
 
 # Second meeting with Nick
 
@@ -34,11 +34,11 @@ Due to being sick and busy with other classes I wasn't able to work on the leade
 
 # Coding the leaderboard
 
-I spent a long time getting the backend of the leaderboard working. Right now I just have dummy information with a list of objects, which will be realtors, and they have a name, and number of potential, active, and past interactions. The leaderboard prints the name and order of the realtors who have the most interactions based on a button you click to be either potential, active, past, or all. There is no styling yet and I still need to figure out how I will be getting this information into the objects I need from the database.
+I spent a long time getting the backend of the leaderboard working. I had a lot of issues with formatting and getting the information to display properly. Right now I just have dummy information with a list of objects, which will be realtors, and they have a name, and number of potential, active, and past interactions. The leaderboard prints the name and order of the realtors who have the most interactions based on a button you click to be either potential, active, past, or all. There is no styling yet and I still need to figure out how I will be getting this information into the objects I need from the database.
 
 # Refactoring the Pending and Log page
 
-I spent a couple days re factoring the code for the log and pending page. I changed to the styling and the object used to display each item. I also changed the the structure of the page being displayed so once the database is set up, everything that needs to be displayed will be displayed and isn't hard coded anymore. Also we figured out how to expand and collapse each button to make the user experience better and that code can be used on the contact page as well.
+I spent a couple days re factoring the code for the log and pending page. I changed to the styling and the object used to display each item. I also changed the the structure of the page being displayed so once the database is set up, everything that needs to be displayed will be displayed and isn't hard coded anymore. Also I figured out how to expand and collapse each button to make the user experience better and that code can be used on the contact page as well. Being able to expand and collapse a button is very useful for our UI because we want each page to appear clutter less so having a lot of buttons everywhere can look messy and be discouraging for users. That's why I spent so much time trying to get buttons to be able to expand and collapse when touched. The only issue I have with the expand and collapse function is I can't seem to dynamically set the height to an undetermined height. This is fine for these pages since the only part that is going to be expanded will have a static height, but the contact page might need a dynamic height for the expand and collapse function since we don't know exactly what we will be showing as a "report" for each contact.
 
 # Contact page
 
@@ -52,3 +52,10 @@ We had a self implemented navigation tool created with react buttons, however I 
 
 After a long time we met with Nick again and was able to show him all the progress we have made since showing him the basic wireframe. Some of the comments he had were to make the buttons color coded so it was easy to tell which category you were placing each interaction in, also he wanted the leaderboard page to be "prettier" which was already a plan and isn't completely styled yet anyways. We also got his input on how the reporting in the contact page should work and that can also be implemented once the database is finished.
 
+# Contact Permissions
+
+I was able to find code online that helped me set up contact permissions for our app. Now the user will be prompted to allow contact permissions when they first navigate to the contact page. The only issue is the app has to force restart after being allowed permissions and this isn't something I have been able to work around, but that shouldn't be a big issue. For the report of each contact we are waiting to get the database up so we can present each contacts report as best as we can.
+
+# SCRUM Meeting
+
+Everything seems to be coming along fine besides the database. We basically have all the functionality created that we can without knowing exactly how the data from the database is going to look. Although we have the database design all done, it is hard to tell how the arrays and other parts of the array are actually going to function. So instead of jumping the gun and implementing things we are waiting for the database to be up and running so we can test it with fully functional data.
