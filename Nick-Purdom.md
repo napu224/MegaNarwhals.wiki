@@ -27,3 +27,15 @@ This meeting was more of the same. We are still doing some research to make sure
 
 # **SCRUM meeting #6**
 We talked about our progress with the app. I mentioned that I had made some progress on my portion of the coding. I was also going to focus on trying to get caught up on the developer notes. Being so behind, it is important to get caught up in order to hit the GCCR word count. Seeing the word count on canvas that I had so far, there is still a lot of work left to do.
+
+# **Meeting with Nick**
+Our group met with Nick for the first time in a while. We let him play with the app we had at the time and he seemed to enjoy the progress. We told him that it wasnt fully functional yet because the backend was not connected at the time but we would get it done by the time it was due. He gave us a few things he thought we could change. Most of his suggestions were stylistic. We let him know our presentation time and he told us he would be there at Marksbury to watch our presentation of the app.
+
+# **SCRUM meeting #7**
+Our final SCRUM meeting we went over where we stood with the project coming to a close. Jeff reminded us of the GCCR word count requirement and how important it is. He also made sure we knew our presentation times for both the coding assignment and the final presentation. After the SCRUM meeting our group made plans to get working on the coding assignment.
+
+# **Coding Assignment/Presentation**
+Our group began work on the coding assignment. We figured that the majority of our project remained unchanged. In other words, we have stayed on the path and trajectory we laid out earlier on in the semester. Nick liked the progress and direction we were taking so we figured it would be reasonable to use the same architecture designs that we used previously. We decided that we would take a video of us demoing our app and make that a good portion of the presentation. We would use unit testing since that is what we used before and seemed to fit with the functionality of the app. Acceptance testing would be used. However, we understand at this point without the database hooked up, much of the app would not be acceptable for delivery at this point. Our metrics were pretty spot on with what we estimated earlier in the project. Most of our presentation consisted of showing our app to Jeff and the class. Jeff asked if we were concerned with the database not being connected yet. We are still confident that we will get it done on time for the final presentation.
+
+# **Final Presentation Preparation**
+This weekend our group plans to get together to put the final touches on our app for Nick. Everything is seemingly coming together and we just want to make sure it is acceptable for delivery. We are also planning on practicing our presentation for Wednesday.
