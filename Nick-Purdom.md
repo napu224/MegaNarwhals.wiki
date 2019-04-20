@@ -39,3 +39,6 @@ Our group began work on the coding assignment. We figured that the majority of o
 
 # **Final Presentation Preparation**
 This weekend our group plans to get together to put the final touches on our app for Nick. Everything is seemingly coming together and we just want to make sure it is acceptable for delivery. We are also planning on practicing our presentation for Wednesday.
+
+
+Word Count: 1400
