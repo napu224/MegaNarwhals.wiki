@@ -10,6 +10,11 @@ Began implementation of device call log. There needs to be permissions that are 
 
 4.08.2019
 Implemented the distinction between the platforms. 
+4.19.2019
+Ran through several tutorials that talked about the relationship with firebase and react native. Today I attempted to set our own name, email, and password but found that it was better to instead use firebase's authentication for emails and passwords. This way we can have accesss to the user id's and also allow Firebase to verify the accounts and passwords. Now the Signup works as intended and the login works as intended. On deck, I will be attempting to implement the user's with each of their clients' numbers and the attributes of each.
+
+4.21.2019
+Our team MegaNarwhals is meeting late today to work on this some more. So far today I have added users with their respective ID's to the database. Soon I am going to work with Brian to get the number's attributes working with the numbers as intended.
 
 # Meeting with Nick
 4.08.2019
