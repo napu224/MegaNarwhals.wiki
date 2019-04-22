@@ -35,3 +35,5 @@ Our team met with Jeff to discuss our progress. Both Nick and Brian made a lot o
 # Team Meeting
 We are coming to the end of the product development. Everything is basically in place, we are just ironing out issues with the database. To that end, we have a minimum viable product. Although, we are concerned about its functionality in the office because of Apple's new permissions. With Android, we are able to get permissions to the call log and use that information to populate the data in our database and the app. With Apple, they no longer allow permissions to the call log. We are concerned about being able to have a work around for this. I'm going to attempt to get permissions to make and receive phone calls, so the app will be able to record when a phone call comes in or goes out in order to populate the data. While this fundamentally works the same, the data may come in differently than anticipated. It also will not allow us to populate the database with already existing information in the phone. This may be annoying to users when they are first using the app.
 
+# Word Count
+1,265
