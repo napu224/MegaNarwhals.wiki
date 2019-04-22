@@ -7,3 +7,9 @@ Our team went to the Ratliff Realty Company's office. Here, we met with Nick and
 # First SCRUM meeting
 
 Our team met with Jeff and talked about the first meeting with Nick, our client. We discussed how we intended to divide the workload and different languages to use in order to develop the app.
+
+# Second SCRUM meeting
+Our team met with Jeff and mostly discussed our choice of language, REACT Native. REACT Native is a relatively new language by Facebook. It's main pro is being able to program both an iOS and Android app with the same code base. This will help save us development time in the long run, even though we have to get over the initial hurdle of learning the language. We plan on using REACT Native to have a basic UI to show to Nick during our next meeting. This will be largely my responsibility as I'm working largely on UI design and implementation. We also discussed what databases we could use that would work well with both iOS and Android.
+
+
+
