@@ -32,3 +32,6 @@ Today our group met with our client, Nick. We showed him the progress that we ha
 Change "potential" to "prospecting". The word "potential" in our app should be changed to "prospecting".
 SOI- This is another acronym we need to change in our app.
 "Pretty up scoreboard" The scoreboard should be more fun so the users have a sense of pride when they are "winning". We mentioned having different colors and/or different trophy icons for those that are in the lead.
+
+# Coding Assignment and Presentation
+As we were working on this assignment, we realized that our project was laid out almost exactly how we had it at the beginning of the semester. For example, our metrics were practically spot on to what we had decided earlier in the year. Our story points estimated and actual were both 43. The product size was estimated to be about 9 user stories. It was 9 user stories. All this to say we left it pretty similar to the architecture assignment with only a few things updated such as the test cases. Also, we realized that the demo would probably take up a decent amount of the time to show off the functionality of the app. We then divided up the presentation amongst ourselves and presented on Wednesday. 
