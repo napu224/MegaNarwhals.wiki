@@ -1,1 +1,0 @@
-Our team met with Jeff and talked about the first meeting with Nick, our client. We discussed how we intended to divide the workload and different languages to use in order to develop the app.
